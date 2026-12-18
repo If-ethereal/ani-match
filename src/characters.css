@@ -1,0 +1,75 @@
+.character-hero {
+  background: radial-gradient(ellipse at 87% 20%,#e8e3ff99,transparent 55%),
+    linear-gradient(120deg,#f1f8ff 20%,#dfeeff 75%,#e7f6ff);
+  overflow: hidden;
+}
+.character-hero .wrap { display: flex; align-items: center; justify-content: space-between; padding-block: 42px }
+.character-form { width: min(55%, 650px); z-index: 1 }
+.character-form > p { margin: 16px 0 22px; font-size: 16px; color: #526581; line-height: 1.7 }
+.character-form .composer { width: 100% }
+.character-form .character-input { gap: 15px; align-items: flex-start; margin-bottom: 6px }
+.preview { position: relative; margin: 0 0 6px; flex-shrink: 0 }
+.preview img { width: 65px; height: 76px; display: block; object-fit: contain; border-radius: 10px; background: #eef4ff }
+.preview button { position: absolute; top: -7px; right: -7px; width: 21px; height: 21px; border-radius: 50%; background: #3d4d70; color: white }
+.attach { display: flex; align-items: center; gap: 7px; position: relative; font-size: 14px; color: #4168e6; cursor: pointer; padding: 7px 0 }
+.attach input { opacity: 0; width: 100%; height: 100%; position: absolute; inset: 0; cursor: pointer }
+.attach:focus-within { outline: 2px solid #5876fc; border-radius: 6px }
+.cloud-option, .cloud-option label, .examples, .explain, .traits { display: flex; align-items: center; gap: 9px; flex-wrap: wrap }
+.cloud-option { margin: 16px 0 6px; font-size: 14px; color: #415373 }
+.cloud-option input { margin: 0; width: 16px; height: 16px; accent-color: #4564f6 }
+.cloud-option summary { color: #4564f6; cursor: pointer; font-size: 13px }
+.cloud-option details[open] { width: 100% }
+.cloud-option details p { font-size: 13px; margin: 6px 0; overflow-wrap: anywhere }
+.privacy { font-size: 13px; color: #64748d; line-height: 1.6 }
+.character-form [role=alert] { color: #a63447; font-size: 14px; margin: 10px 0 }
+.examples { margin-top: 18px }
+.examples button { font-size: 13px; background: #ffffffdc; border-radius: 25px; padding: 8px 14px; color: #425576 }
+.examples button:hover { color: #4564f6 }
+.photo-stack { position: relative; width: 40%; aspect-ratio: 1.45 }
+.photo-stack img {
+  position: absolute; top: 15%; left: 1%; width: 40%; aspect-ratio: .76; object-fit: cover;
+  border: 7px solid white; border-bottom-width: 19px; border-radius: 17px;
+  transform: rotate(-13deg); box-shadow: 1px 13px 36px #4159a531;
+}
+.photo-stack img:nth-child(2) { left: 29%; width: 44%; top: 4%; transform: rotate(3deg); z-index: 1 }
+.photo-stack img:nth-child(3) { left: 58%; transform: rotate(14deg) }
+.photo-stack b, .photo-stack i { position: absolute; color: #ffbd49; font-size: clamp(35px,4vw,60px); left: 10%; top: -13% }
+.photo-stack i { top: 83%; left: 92%; color: #6285ff; font-style: normal }
+.explain { margin: 0 0 22px; font-size: 14px; line-height: 1.6; color: #526581 }
+.explain strong { color: #4564f6 }
+.explain span + span::before { content: " · "; color: #899ec5 }
+.reset, .similar { font-size: 14px; color: #4564f6 }
+.people .cover { aspect-ratio: .82 }
+.people .cover img { object-position: 50% 24% }
+.origin { font-size: 14px; color: #687790; overflow: hidden; white-space: nowrap; text-overflow: ellipsis }
+.traits { gap: 5px; margin-top: 10px }
+.traits span { font-size: 12px; color: #5c6c88; background: #f2f5fa; border-radius: 7px; padding: 4px 7px }
+.traits .hit { color: #3e60d7; background: #eaf1ff }
+.similar { font-size: 13px; margin-top: 10px; padding-block: 4px }
+.spin { animation: rotate 1s linear infinite }
+@keyframes rotate { to { transform: rotate(360deg) } }
+button:disabled { opacity: .65; cursor: wait }
+@media (min-width: 741px) and (max-width: 1060px) {
+  header .bar nav { margin-left: 25px; gap: 20px }
+  header .bar .search { width: 175px }
+  header .bar .profile { margin-left: 15px }
+}
+@media (max-width: 740px) {
+  header .bar nav { gap: 8px; font-size: 14px }
+  .character-hero .wrap { padding-block: 28px 22px; position: relative }
+  .character-form { width: 100% }
+  .character-form h1 { font-size: clamp(24px,5.6vw,34px); width: fit-content }
+  .character-form h1 span { display: inline }
+  .character-form h1 i { display: none }
+  .character-form > p { width: 58%; font-size: 13px; margin: 10px 0 16px }
+  .photo-stack { width: min(34%, 142px); position: absolute; right: 0; top: 36px }
+  .photo-stack img { border-width: 2px; border-bottom-width: 6px; border-radius: 6px }
+  .photo-stack b, .photo-stack i { font-size: 18px; top: -23% }
+  .photo-stack i { top: 80% }
+  .examples { gap: 6px; margin-top: 12px }
+  .examples button { font-size: 12px; padding: 7px 9px }
+  .privacy, .cloud-option { font-size: 12px }
+  .character-actions button { font-size: 14px }
+  .traits span { padding: 4px 5px }
+  .attach { font-size: 13px }
+}

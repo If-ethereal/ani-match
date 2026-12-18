@@ -1,0 +1,21 @@
+node_modules/
+dist/
+.env*
+!.env.example
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+database/
+# 第三方图片、评分快照、归档和本地密钥
+/public/covers/
+/public/characters/
+/src/ratings.json
+*.db
+*.db-*
+*.sqlite*
+*.zip
+*.pem
+*.key
+.checks/
+*.log
